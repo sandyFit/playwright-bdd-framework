@@ -1,0 +1,30 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "commonjs",
+        "moduleResolution": "bundler",
+        "ignoreDeprecations": "6.0",
+        "esModuleInterop": true,
+        "resolveJsonModule": true,
+        "types": [
+            "node",
+            "@playwright/test"
+        ],
+        "outDir": "./dist",
+        "rootDir": ".",
+        "baseUrl": ".",
+        "skipLibCheck": true,
+        "strict": true,
+        "noImplicitAny": false
+    },
+    "include": [
+        "src/**/*",
+        "playwright.config.ts",
+        "types/**/*.d.ts"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist",
+        "reports"
+    ]
+}
